@@ -19,16 +19,22 @@ The project also checks data quality and considers whether the values are plausi
 ```text
 .
 ├── .gitignore
+├── Alzheimer's Disease data dictionary .docx
 ├── Assignment_3B_Alzheimers_Evidence.docx.md
 ├── 02_partB_analysis.ipynb
+├── data/
+│   └── raw/
+│       └── alzheimers_disease_data.csv.csv
 └── README.md
 ```
 
 - **`02_partB_analysis.ipynb`** — the main Part B notebook. It contains the data audit, descriptive analysis, charts, data-quality review, and final summary.
 - **`Assignment_3B_Alzheimers_Evidence.docx.md`** — the assignment requirements.
-- **`.gitignore`** — prevents files in `data/raw/` from being added to Git by mistake.
+- **`Alzheimer's Disease data dictionary .docx`** — describes the dataset variables and their documented meanings.
+- **`data/raw/alzheimers_disease_data.csv.csv`** — the dataset analysed in the notebook.
+- **`.gitignore`** — allows this CSV but keeps other files in `data/raw/` out of Git by default.
 
-The Part A notebook, the Word data dictionary, the raw CSV, and the HTML export are not included. The Part A notebook and HTML export contain many saved tables, and the Part A notebook refers to a Google Drive location. Review and clean saved outputs, confirm access and sharing permissions, and make sure paths work locally before adding them to GitHub. The raw dataset is excluded to protect privacy and follow course or institutional rules.
+The Part A notebook and the HTML export are not included. They contain many saved tables, and the Part A notebook refers to a Google Drive location. Review and clean saved outputs, confirm access and sharing permissions, and make sure paths work locally before adding them to GitHub.
 
 ## Data description
 
@@ -52,7 +58,7 @@ The notebook expects the CSV file at this path, relative to the project folder:
 data/raw/alzheimers_disease_data.csv.csv
 ```
 
-The data file is not included in this repository. To run the notebook, get the file from an approved course source and save it at the path above. The `.gitignore` excludes `data/raw/`. Do not upload patient data or other restricted data to GitHub unless you have checked that sharing is allowed. Follow your course and institution’s rules, even when using a private repository.
+The CSV and data dictionary are included after confirming that sharing is authorized. The `.gitignore` allows the named CSV but excludes other files in `data/raw/` by default. Follow course and institutional rules if you use or share another copy of the data.
 
 ## How to run the notebook
 
@@ -63,7 +69,7 @@ The data file is not included in this repository. To run the notebook, get the f
    python -m pip install pandas numpy matplotlib seaborn
    ```
 
-3. Save the approved CSV file at `data/raw/alzheimers_disease_data.csv.csv`.
+3. Confirm that `data/raw/alzheimers_disease_data.csv.csv` is present.
 4. Open `02_partB_analysis.ipynb` in Jupyter or VS Code.
 5. Select the Python environment with the required libraries and run the cells in order from the project folder.
 
