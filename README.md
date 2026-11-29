@@ -20,13 +20,11 @@ The project also checks data quality and considers whether the values are plausi
 .
 ├── .gitignore
 ├── Assignment_3B_Alzheimers_Evidence.docx.md
-├── 01_analysis_dataset.md
 ├── 02_partB_analysis.ipynb
 └── README.md
 ```
 
 - **`02_partB_analysis.ipynb`** — the main Part B notebook. It contains the data audit, descriptive analysis, charts, data-quality review, and final summary.
-- **`01_analysis_dataset.md`** — notes about the dataset and its initial audit.
 - **`Assignment_3B_Alzheimers_Evidence.docx.md`** — the assignment requirements.
 - **`.gitignore`** — prevents files in `data/raw/` from being added to Git by mistake.
 
